@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KomaMine — Offline Japanese Manga OCR Dictionary &amp; SRS</title>
+  <meta name="description" content="100% offline Japanese OCR dictionary, vertical manga furigana filter, deinflector, pitch accent viewer, FSRS-6 review, and Anki .apkg exporter for iPhone and iPad.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --border: #d2d2d7;
+      --accent: #0071e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #1c1c1e;
+        --border: #38383a;
+        --accent: #2997ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    nav.langs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 28px;
+      font-size: 0.9rem;
+    }
+    nav.langs a {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--fg);
+      text-decoration: none;
+    }
+    nav.langs a:hover { border-color: var(--accent); color: var(--accent); }
+    .hero {
+      padding: 28px 24px;
+      border-radius: 18px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--accent) 14%, transparent);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2.1rem; margin: 0 0 8px; letter-spacing: -0.025em; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 22px 0 28px;
+    }
+    .card {
+      padding: 18px;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+    .card h2 { font-size: 1.05rem; margin: 0 0 6px; }
+    .card p { font-size: 0.93rem; color: var(--muted); margin: 0; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--fg);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.875rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    @supports selector(:has(*)) {
+      .lang { display: none; }
+      #en { display: block; }
+      .lang:target, .lang:has(:target) { display: block; }
+      body:has(.lang:not(#en):target) #en { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="langs" aria-label="Language">
+      <a href="#en">English</a>
+      <a href="#zh-hans">简体中文</a>
+    </nav>
+
+    <section class="lang" id="en" lang="en">
+      <div class="hero">
+        <span class="badge">100% Offline · Zero Accounts · Data Not Collected</span>
+        <h1>KomaMine</h1>
+        <p class="subtitle">Instant offline Japanese OCR dictionary, vertical manga furigana filter, pitch accent lookup, built-in FSRS-6 review, and Anki <code>.apkg</code> sentence mining for iPhone and iPad.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Vertical Manga OCR &amp; Furigana Filter</h2>
+          <p>Crop any speech bubble or game dialogue box. Lock single-language Japanese Vision OCR, filter ruby furigana automatically, and toggle vertical/horizontal order in 0 ms.</p>
+        </div>
+        <div class="card">
+          <h2>Zero-Permission Screenshot Flow</h2>
+          <p>Use iOS "Copy and Delete" + native PasteButton or the Share Extension to mine screenshots without granting full Photos library access.</p>
+        </div>
+        <div class="card">
+          <h2>Offline Dictionary, Pitch &amp; Deinflector</h2>
+          <p>219,000+ offline JMdict entries with clean-room Japanese deinflection, UniDic pitch accent graphs, Jiten frequency ranks, JLPT community estimates, and on-device TTS &amp; Translation.</p>
+        </div>
+        <div class="card">
+          <h2>Built-In FSRS-6 &amp; Anki .apkg Export</h2>
+          <p>Review mined cards natively with FSRS-6 spaced repetition, or export standard Schema 11 <code>.apkg</code> decks (with cropped bubbles &amp; ruby toggle CSS) and UTF-8 <code>.tsv</code> files.</p>
+        </div>
+      </div>
+
+      <div class="links">
+        <a class="btn primary" href="./support.html#en">Support &amp; FAQ</a>
+        <a class="btn" href="./privacy.html#en">Privacy Policy</a>
+        <a class="btn" href="./terms.html#en">Terms of Use</a>
+        <a class="btn" href="./licenses.html#en">Dictionary &amp; Open-Source Licenses</a>
+        <a class="btn" href="https://github.com/ihxperfect/komamine-dict-builder">Dictionary Build Script (CC BY-SA 4.0)</a>
+      </div>
+
+      <footer>
+        <span>© 2026 KomaMine</span>
+        <span>Contact: <a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a></span>
+      </footer>
+    </section>
+
+    <section class="lang" id="zh-hans" lang="zh-Hans">
+      <div class="hero">
+        <span class="badge">100% 纯离线 · 零账号 · 零数据收集</span>
+        <h1>KomaMine</h1>
+        <p class="subtitle">专为 iPhone / iPad 打造的纯离线日语漫画竖排 OCR 划词词典、振假名过滤、高低音调查询、内置 FSRS-6 间隔复习与 Anki <code>.apkg</code> 句矿导出工具。</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>漫画竖排 OCR 与振假名过滤</h2>
+          <p>框选漫画气泡或游戏对话框，单语种日语离线识别，自动过滤振假名并按右→左、上→下正确排版，支持 0 ms 切换竖/横排与纠错。</p>
+        </div>
+        <div class="card">
+          <h2>零相册权限极速截屏流</h2>
+          <p>配合系统截屏「拷贝并删除」与原生 PasteButton，或通过 Share Extension 零解码入队，全程无需授予完整相册读写权限。</p>
+        </div>
+        <div class="card">
+          <h2>离线词典、音调与活用还原</h2>
+          <p>内置 21.9 万+ 离线词条、净室自研日语活用形还原、UniDic 高低音调折线、Jiten 词频、Waller JLPT 估算及端侧离线朗读/译句。</p>
+        </div>
+        <div class="card">
+          <h2>内置 FSRS-6 复习与 Anki 导出</h2>
+          <p>应用内独立完成 FSRS-6 翻转复习，亦支持批量导出含气泡缩略图与点击显隐假名 CSS 的标准 Schema 11 <code>.apkg</code> 卡包及 UTF-8 <code>.tsv</code>。</p>
+        </div>
+      </div>
+
+      <div class="links">
+        <a class="btn primary" href="./support.html#zh-hans">使用支持与常见问题</a>
+        <a class="btn" href="./privacy.html#zh-hans">隐私政策</a>
+        <a class="btn" href="./terms.html#zh-hans">使用条款</a>
+        <a class="btn" href="./licenses.html#zh-hans">词库与开源许可声明</a>
+        <a class="btn" href="https://github.com/ihxperfect/komamine-dict-builder">词库构建脚本仓库（CC BY-SA 4.0）</a>
+      </div>
+
+      <footer>
+        <span>© 2026 KomaMine</span>
+        <span>联系邮箱：<a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a></span>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      if (location.hash) return;
+      for (const l of navigator.languages || []) {
+        const c = l.toLowerCase();
+        const t = c.startsWith("zh") ? "zh-hans" : "en";
+        if (document.getElementById(t)) {
+          if (t !== "en") location.replace("#" + t);
+          break;
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

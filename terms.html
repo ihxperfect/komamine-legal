@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KomaMine — Terms of Use / 使用条款</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --border: #d2d2d7;
+      --accent: #0071e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #1c1c1e;
+        --border: #38383a;
+        --accent: #2997ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    nav.langs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+    }
+    nav.langs a {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--fg);
+      text-decoration: none;
+    }
+    nav.langs a:hover { border-color: var(--accent); color: var(--accent); }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 24px; }
+    h2 { font-size: 1.15rem; margin: 26px 0 8px; }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    a { color: var(--accent); text-decoration: none; }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.875rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    @supports selector(:has(*)) {
+      .lang { display: none; }
+      #en { display: block; }
+      .lang:target, .lang:has(:target) { display: block; }
+      body:has(.lang:not(#en):target) #en { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="langs" aria-label="Language">
+      <a href="#en">English</a>
+      <a href="#zh-hans">简体中文</a>
+    </nav>
+
+    <section class="lang" id="en" lang="en">
+      <h1>KomaMine Terms of Use</h1>
+      <p class="meta">Effective Date: December 26, 2026</p>
+
+      <p>By downloading or using KomaMine on iOS or iPadOS, you agree to these Terms of Use and Apple's Standard Licensed Application End User License Agreement (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>).</p>
+
+      <h2>1. Free Features &amp; KomaMine Pro</h2>
+      <ul>
+        <li><strong>Free Version:</strong> Includes unlimited offline OCR, furigana filtering, dictionary lookup, Japanese deinflection, Japanese TTS playback, on-device offline sentence translation, built-in FSRS-6 review, UTF-8 <code>.tsv</code> export, and local storage for up to 25 Vault cards.</li>
+        <li><strong>KomaMine Pro (One-Time Lifetime):</strong> A non-consumable in-app purchase that permanently unlocks unlimited Vault cards and batch <code>.apkg</code> flashcard deck export with cropped bubble images.</li>
+        <li><strong>KomaMine Pro (Annual Subscription):</strong> An auto-renewable yearly subscription (with a 14-day free trial for eligible new subscribers) unlocking the same Pro features for the duration of the active subscription.</li>
+      </ul>
+
+      <h2>2. Billing, Auto-Renewal &amp; Cancellation</h2>
+      <ul>
+        <li>All purchases and subscriptions are billed and managed exclusively by Apple through your Apple Account.</li>
+        <li>For the Annual Plan, payment is charged at confirmation of purchase (or upon expiration of the 14-day free trial unless canceled beforehand).</li>
+        <li>Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period.</li>
+        <li>You can manage or cancel your subscription anytime in iOS Settings → Apple Account → Subscriptions.</li>
+        <li>Any unused portion of a free trial period is forfeited when you purchase a subscription or lifetime unlock.</li>
+        <li>Refund requests are processed directly by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+      </ul>
+
+      <h2>3. User Content &amp; Personal Study Use</h2>
+      <p>You are solely responsible for the screenshots, text, and study decks you import into or export from KomaMine. KomaMine processes all content locally on your device for personal language learning and does not host, transmit, or redistribute user content.</p>
+
+      <h2>4. Dictionary &amp; Open-Source Data</h2>
+      <p>KomaMine incorporates open-source linguistic datasets (EDRDG JMdict/KANJIDIC2, JmdictFurigana, NINJAL UniDic 2.1.2 under BSD, Jiten.moe frequency data, and Jonathan Waller JLPT lists) under their respective licenses. JLPT level tags are community estimates and are not official JEES or Japan Foundation test lists. Full attributions and license notices are available on our <a href="./licenses.html#en">Dictionary &amp; Open-Source Licenses</a> page and inside the app under Settings → About &amp; Dictionary Licenses.</p>
+
+      <h2>5. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>KomaMine and its bundled dictionary datasets are provided "as is" without warranties of any kind, express or implied, including accuracy of OCR recognition, dictionary definitions, pitch accents, translations, or fitness for a particular purpose. To the fullest extent permitted by applicable law, the developer shall not be liable for any indirect, incidental, or consequential damages arising from use of the app.</p>
+
+      <h2>6. Changes &amp; Contact</h2>
+      <p>We may update these Terms from time to time by posting the revised version on this page. For questions, contact <a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a>.</p>
+
+      <footer>
+        <span>© 2026 KomaMine</span>
+        <span>
+          <a href="./index.html#en">Home</a> ·
+          <a href="./privacy.html#en">Privacy</a> ·
+          <a href="./support.html#en">Support</a> ·
+          <a href="./licenses.html#en">Licenses</a>
+        </span>
+      </footer>
+    </section>
+
+    <section class="lang" id="zh-hans" lang="zh-Hans">
+      <h1>KomaMine 使用条款</h1>
+      <p class="meta">生效日期：2026 年 12 月 26 日</p>
+
+      <p>下载或使用 iOS / iPadOS 版 KomaMine 即表示你同意本使用条款以及 Apple 标准许可应用程序最终用户许可协议（<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>）。</p>
+
+      <h2>1. 免费功能与 KomaMine Pro</h2>
+      <ul>
+        <li><strong>免费版：</strong>提供无限次离线 OCR、振假名过滤、离线查词、日语活用还原、日语离线朗读、端侧离线整句翻译、内置 FSRS-6 复习、UTF-8 <code>.tsv</code> 导出，以及句矿库免费保存最多 25 张卡片。</li>
+        <li><strong>KomaMine Pro 终身买断：</strong>一次性非消耗型内购，永久解锁无限句矿库容量与含裁剪气泡图的标准 <code>.apkg</code> 卡包批量导出。</li>
+        <li><strong>KomaMine Pro 年度订阅：</strong>自动续期按年订阅（符合条件的新订户享 14 天免费试用），在订阅有效期内解锁上述全部 Pro 功能。</li>
+      </ul>
+
+      <h2>2. 计费、自动续订与取消</h2>
+      <ul>
+        <li>所有内购与订阅均由 Apple 通过你的 Apple 账户统一计费与管理。</li>
+        <li>年度订阅将在确认购买时（或 14 天免费试用期届满且未提前取消时）从你的 Apple 账户扣款。</li>
+        <li>除非在当前订阅周期结束前至少 24 小时关闭自动续期，否则订阅将自动续订。</li>
+        <li>你可随时前往 iOS「设置 → Apple 账户 → 订阅」管理或取消订阅。</li>
+        <li>若在免费试用期内购买正式订阅或终身版，未使用的试用期将自动失效。</li>
+        <li>所有退款申请均由 Apple 官方渠道统一处理：<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。</li>
+      </ul>
+
+      <h2>3. 用户内容与个人学习用途</h2>
+      <p>你对导入 KomaMine 的截图、文本及导出的个人学习卡包承担全部责任。KomaMine 仅在你的设备本地处理内容用于个人语言学习，不托管、不上传、不分发任何用户内容。</p>
+
+      <h2>4. 词库与开源数据声明</h2>
+      <p>KomaMine 依据各自开源协议集成了 EDRDG JMdict/KANJIDIC2、JmdictFurigana、NINJAL UniDic 2.1.2（BSD 许可）、Jiten.moe 词频与 Jonathan Waller JLPT 词表。应用内显示的 JLPT 等级属于社区估算参考，并非日本国际交流基金会或 JEES 官方考试词表。完整署名与协议全文请见<a href="./licenses.html#zh-hans">词库与开源许可声明</a>页面或应用内「设置 → About &amp; Dictionary Licenses」。</p>
+
+      <h2>5. 免责声明与责任限制</h2>
+      <p>KomaMine 及随包离线词库均按「现状（as is）」提供，不就 OCR 识别率、词条释义、音调标注、机器翻译准确性或特定用途适用性作任何明示或默示担保。在适用法律允许的最大范围内，开发者不对因使用本应用产生的任何间接、附带或衍生损害承担责任。</p>
+
+      <h2>6. 条款更新与联系我们</h2>
+      <p>我们可能会不定期更新本使用条款并在本页面公布。如有疑问，请联系 <a href="mailto:hxperfect.star@gmail.com">hxperfect.star@gmail.com</a>。</p>
+
+      <footer>
+        <span>© 2026 KomaMine</span>
+        <span>
+          <a href="./index.html#zh-hans">首页</a> ·
+          <a href="./privacy.html#zh-hans">隐私政策</a> ·
+          <a href="./support.html#zh-hans">支持</a> ·
+          <a href="./licenses.html#zh-hans">许可声明</a>
+        </span>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      if (location.hash) return;
+      for (const l of navigator.languages || []) {
+        const c = l.toLowerCase();
+        const t = c.startsWith("zh") ? "zh-hans" : "en";
+        if (document.getElementById(t)) {
+          if (t !== "en") location.replace("#" + t);
+          break;
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
